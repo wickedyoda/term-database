@@ -7,6 +7,10 @@ on:
 
 jobs:
   validate:
+    # The check run name is the job name, and branch protection on main requires the
+    # context "Validate Term Database". Without this the job emits "validate", the
+    # required context never appears, and a PR can never satisfy the gate.
+    name: Validate Term Database
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
