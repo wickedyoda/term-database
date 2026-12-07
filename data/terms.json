@@ -5,7 +5,7 @@
     "version": "1.0.0",
     "license": "CC-BY-SA-4.0",
     "created_at": "2026-10-22",
-    "updated_at": "2026-10-23",
+    "updated_at": "2026-12-07",
     "total_terms": 140,
     "categories": [
       "networking",
@@ -650,7 +650,7 @@
     {
       "id": "man-in-the-middle-attack",
       "term": "Man-in-the-middle attack",
-      "definition": "In cryptography and computer security, a man-in-the-middle (MITM) attack, or on-path attack, is a cyberattack where the attacker secretly relays and possibly alters the communications between two parties who believe that they are directly communicating with each other, where in actuality the…",
+      "definition": "In information security, a man-in-the-middle (MITM) attack, or on-path attack, is a scenario where an attacker secretly relays and possibly alters the communications between two parties who believe that they are directly communicating with each other.",
       "category": "security",
       "subcategory": "threat",
       "aliases": [],
@@ -659,7 +659,7 @@
         "https://en.wikipedia.org/wiki/Man-in-the-middle_attack"
       ],
       "added_at": "2026-10-23",
-      "updated_at": "2026-10-23"
+      "updated_at": "2026-12-07"
     },
     {
       "id": "zero-day",
@@ -927,7 +927,7 @@
     {
       "id": "oauth",
       "term": "OAuth",
-      "definition": "OAuth (version 1: RFC-5849, version 2: RFC-6749; sometimes incorrectly extended to open authorization) is an open standard for access delegation, commonly used as a way for internet users to grant websites or applications access to their information on other websites but without giving them the…",
+      "definition": "OAuth (version 1: RFC-5849, version 2: RFC-6749; sometimes incorrectly extended to open authorization) is an open standard for access delegation, commonly used as a way for Internet users to grant websites or applications access to their information on other websites but without giving them the…",
       "category": "security",
       "subcategory": "framework",
       "aliases": [],
@@ -935,7 +935,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/OAuth"
       ],
-      "added_at": "2026-10-23"
+      "added_at": "2026-10-23",
+      "updated_at": "2026-12-07"
     },
     {
       "id": "saml",
@@ -1148,7 +1149,7 @@
     {
       "id": "algorithm",
       "term": "Algorithm",
-      "definition": "In mathematics and computer science, an algorithm is any well-defined set of instructions that when followed terminates after a finite number of steps that comprise a solution to a given computational problem.",
+      "definition": "In mathematics and computer science, an algorithm is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation.",
       "category": "programming",
       "subcategory": "computer science",
       "aliases": [],
@@ -1156,7 +1157,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Algorithm"
       ],
-      "added_at": "2026-10-23"
+      "added_at": "2026-10-23",
+      "updated_at": "2026-12-07"
     },
     {
       "id": "ethernet",
@@ -1525,7 +1527,7 @@
     {
       "id": "ssh",
       "term": "SSH",
-      "definition": "The Secure Shell Protocol (SSH Protocol) is a cryptographic network protocol for operating network services securely over an unsecured network.",
+      "definition": "The Secure Shell (SSH) protocol is a cryptographic network protocol for operating network services securely over an unsecured network.",
       "category": "networking",
       "subcategory": "protocol",
       "aliases": [],
@@ -1533,7 +1535,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/SSH"
       ],
-      "added_at": "2026-10-23"
+      "added_at": "2026-10-23",
+      "updated_at": "2026-12-07"
     },
     {
       "id": "telnet",
@@ -1876,7 +1879,7 @@
     {
       "id": "elasticsearch",
       "term": "Elasticsearch",
-      "definition": "Elasticsearch is a source-available search engine developed by Elastic.",
+      "definition": "Elasticsearch is a free and open-source search engine developed by Elastic.",
       "category": "programming",
       "subcategory": "search",
       "aliases": [],
@@ -1884,7 +1887,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Elasticsearch"
       ],
-      "added_at": "2026-10-23"
+      "added_at": "2026-10-23",
+      "updated_at": "2026-12-07"
     },
     {
       "id": "arp",
