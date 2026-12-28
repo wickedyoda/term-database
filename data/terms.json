@@ -5,7 +5,7 @@
     "version": "1.0.0",
     "license": "CC-BY-SA-4.0",
     "created_at": "2026-10-22",
-    "updated_at": "2026-10-23",
+    "updated_at": "2026-12-28",
     "total_terms": 140,
     "categories": [
       "networking",
@@ -637,7 +637,7 @@
     {
       "id": "denial-of-service-attack",
       "term": "Denial-of-service attack",
-      "definition": "In computing, a denial-of-service attack (DoS attack doss) is a cyberattack in which the perpetrator seeks to make a machine or network resource unavailable to its intended users by temporarily or indefinitely disrupting services of a host connected to a network.",
+      "definition": "In computing, a denial-of-service attack (DoS attack doss) is a cyberattack in which the threat actor seeks to make an online service, website, or mobile application unavailable to its intended users by temporarily or indefinitely disrupting the servers, appliances, cloud services, DNS resolution…",
       "category": "security",
       "subcategory": "threat",
       "aliases": [],
@@ -645,12 +645,13 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Denial-of-service_attack"
       ],
-      "added_at": "2026-10-23"
+      "added_at": "2026-10-23",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "man-in-the-middle-attack",
       "term": "Man-in-the-middle attack",
-      "definition": "In cryptography and computer security, a man-in-the-middle (MITM) attack, or on-path attack, is a cyberattack where the attacker secretly relays and possibly alters the communications between two parties who believe that they are directly communicating with each other, where in actuality the…",
+      "definition": "In information security, a man-in-the-middle (MITM) attack, or on-path attack, is a scenario where an attacker secretly relays and possibly alters the communications between two parties who believe that they are directly communicating with each other.",
       "category": "security",
       "subcategory": "threat",
       "aliases": [],
@@ -659,7 +660,7 @@
         "https://en.wikipedia.org/wiki/Man-in-the-middle_attack"
       ],
       "added_at": "2026-10-23",
-      "updated_at": "2026-10-23"
+      "updated_at": "2026-12-28"
     },
     {
       "id": "zero-day",
@@ -927,7 +928,7 @@
     {
       "id": "oauth",
       "term": "OAuth",
-      "definition": "OAuth (version 1: RFC-5849, version 2: RFC-6749; sometimes incorrectly extended to open authorization) is an open standard for access delegation, commonly used as a way for internet users to grant websites or applications access to their information on other websites but without giving them the…",
+      "definition": "OAuth (version 1: RFC-5849, version 2: RFC-6749; sometimes incorrectly extended to open authorization) is an open standard for access delegation, commonly used as a way for Internet users to grant websites or applications access to their information on other websites but without giving them the…",
       "category": "security",
       "subcategory": "framework",
       "aliases": [],
@@ -935,7 +936,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/OAuth"
       ],
-      "added_at": "2026-10-23"
+      "added_at": "2026-10-23",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "saml",
@@ -1031,7 +1033,7 @@
     {
       "id": "threat-model",
       "term": "Threat model",
-      "definition": "Threat modeling is a process by which potential threats, such as structural vulnerabilities or the absence of appropriate safeguards, can be identified and enumerated, and countermeasures or controls prioritized.",
+      "definition": "Threat modeling is the practice of analyzing a representation of a system in order to identify potential threats to it, such as structural vulnerabilities or missing safeguards, and to decide which countermeasures or controls to prioritize.",
       "category": "security",
       "subcategory": "process",
       "aliases": [],
@@ -1039,7 +1041,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Threat_model"
       ],
-      "added_at": "2026-10-23"
+      "added_at": "2026-10-23",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "reverse-proxy",
@@ -1148,7 +1151,7 @@
     {
       "id": "algorithm",
       "term": "Algorithm",
-      "definition": "In mathematics and computer science, an algorithm is any well-defined set of instructions that when followed terminates after a finite number of steps that comprise a solution to a given computational problem.",
+      "definition": "In mathematics and computer science, an algorithm is a finite sequence of mathematically rigorous instructions, typically used to solve a class of specific problems or to perform a computation.",
       "category": "programming",
       "subcategory": "computer science",
       "aliases": [],
@@ -1156,7 +1159,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Algorithm"
       ],
-      "added_at": "2026-10-23"
+      "added_at": "2026-10-23",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "ethernet",
@@ -1200,7 +1204,7 @@
     {
       "id": "rsa",
       "term": "RSA (cryptosystem)",
-      "definition": "The RSA (Rivest–Shamir–Adleman) cryptosystem is a family of public-key cryptosystems (one of the oldest), widely used for secure data transmission.",
+      "definition": "The RSA (Rivest–Shamir–Adleman) cryptosystem is a family of one of the oldest public-key cryptosystems, widely used for secure data transmission.",
       "category": "security",
       "subcategory": "cryptography",
       "aliases": [],
@@ -1208,7 +1212,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/RSA_%28cryptosystem%29"
       ],
-      "added_at": "2026-10-23"
+      "added_at": "2026-10-23",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "sha-2",
@@ -1343,7 +1348,7 @@
     {
       "id": "distributed-denial-of-service-attack",
       "term": "Distributed denial-of-service attack",
-      "definition": "In computing, a denial-of-service attack (DoS attack doss) is a cyberattack in which the perpetrator seeks to make a machine or network resource unavailable to its intended users by temporarily or indefinitely disrupting services of a host connected to a network.",
+      "definition": "In computing, a denial-of-service attack (DoS attack doss) is a cyberattack in which the threat actor seeks to make an online service, website, or mobile application unavailable to its intended users by temporarily or indefinitely disrupting the servers, appliances, cloud services, DNS resolution…",
       "category": "security",
       "subcategory": "threat",
       "aliases": [],
@@ -1351,7 +1356,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Distributed_denial-of-service_attack"
       ],
-      "added_at": "2026-10-23"
+      "added_at": "2026-10-23",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "python",
@@ -1382,7 +1388,7 @@
     {
       "id": "git",
       "term": "Git (software)",
-      "definition": "Git is a distributed version control software system that is capable of managing versions of source code or data.",
+      "definition": "Git is a distributed version control computer system created by Linus Torvalds in 2005.",
       "category": "programming",
       "subcategory": "tool",
       "aliases": [],
@@ -1390,7 +1396,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Git_%28software%29"
       ],
-      "added_at": "2026-10-23"
+      "added_at": "2026-10-23",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "nginx",
@@ -1525,7 +1532,7 @@
     {
       "id": "ssh",
       "term": "SSH",
-      "definition": "The Secure Shell Protocol (SSH Protocol) is a cryptographic network protocol for operating network services securely over an unsecured network.",
+      "definition": "The Secure Shell (SSH) protocol is a cryptographic network protocol for operating network services securely over an unsecured network.",
       "category": "networking",
       "subcategory": "protocol",
       "aliases": [],
@@ -1533,7 +1540,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/SSH"
       ],
-      "added_at": "2026-10-23"
+      "added_at": "2026-10-23",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "telnet",
@@ -1876,7 +1884,7 @@
     {
       "id": "elasticsearch",
       "term": "Elasticsearch",
-      "definition": "Elasticsearch is a source-available search engine developed by Elastic.",
+      "definition": "Elasticsearch is a open-source search engine developed by Elastic.",
       "category": "programming",
       "subcategory": "search",
       "aliases": [],
@@ -1884,7 +1892,8 @@
       "sources": [
         "https://en.wikipedia.org/wiki/Elasticsearch"
       ],
-      "added_at": "2026-10-23"
+      "added_at": "2026-10-23",
+      "updated_at": "2026-12-28"
     },
     {
       "id": "arp",
